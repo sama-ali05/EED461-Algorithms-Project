@@ -17,7 +17,11 @@ Dynamic Programming (Top-Down Bitmask Memoization)
 1. **Bitmask State:** All $S = \frac{n(n+1)(2n+1)}{6}$ squares are tracked in a bitmask `mask` (`1` = intact, `0` = broken).
 2. **Base Case:** `dp[0] = 0` (no intact squares remain).
 3. **Recurrence:** Pick the first intact square $s$ in `mask` and try removing each toothpick $t$ on its perimeter:
-   $$\text{dp}[\text{mask}] = 1 + \min_{t \in \text{boundary}(s)} \text{dp}[\text{mask} \ \& \ \sim\text{breaks}[t]]$$
+
+   $$
+   \text{dp}[\text{mask}] = 1 + \min_{t \in \text{boundary}(s)} \text{dp}[\text{mask} \setminus \text{breaks}[t]]
+   $$
+
 4. **Reconstruction:** Memoize solved states and backtrack via `choice[mask]` to return the removed toothpick coordinates.
 
 ## Complexity Analysis
@@ -37,6 +41,3 @@ Let $S = \frac{n(n + 1)(2n + 1)}{6} = \Theta(n^3)$ be the total number of square
 | `2` | `5` | `3` | `[(0, 1), (0, 3), (3, 2)]` | PASS | `0.039 ms` |
 | `3` | `14` | `6` | `[(0, 1), (0, 3), (2, 5), (4, 1), (2, 3), (5, 4)]` | PASS | `0.138 ms` |
 
-## How to Run
-```bash
-python killing_squares.py
