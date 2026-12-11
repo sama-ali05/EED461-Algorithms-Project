@@ -1,0 +1,51 @@
+TASK 7 - POISONED WINE
+TEST CASES
+
+Number of Barrels: 1000
+
+-----------------------------------
+Test Case 1 - 10 Testers (Base 2)
+-----------------------------------
+Input:
+Number of testers: 10
+Results: 0,0,0,0,0,0,0,0,0,0
+
+Expected Output:
+Poisoned Barrel: 1
+Identification: SUCCESS
+
+-----------------------------------
+Test Case 2 - 7 Testers (Base 3)
+-----------------------------------
+Input:
+Number of testers: 7
+Results: 1,1,1,1,1,0,0
+
+Expected Output:
+Poisoned Barrel: 500
+Identification: SUCCESS
+
+-----------------------------------
+Test Case 3 - 6 Testers (Invalid)
+-----------------------------------
+Input:
+Number of testers: 6
+
+Expected Output:
+Possible: False
+Status: INVALID
+Not enough testers. At least 7 testers are required.
+
+Schedule: {}
+Decoder: {}
+
+-----------------------------------
+Test Case 4 - 8 Testers (Base 3)
+-----------------------------------
+Input:
+Number of testers: 8
+Results: 2,0,2,0,1,2,0,0
+
+Expected Output:
+Poisoned Barrel: 750
+Identification: SUCCESS
