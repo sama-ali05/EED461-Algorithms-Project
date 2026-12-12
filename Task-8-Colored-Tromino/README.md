@@ -1,17 +1,20 @@
-# Task 8 - Colored Tromino Tiling
+# Task 8 – Colored Tromino Tiling (Divide and Conquer)
 
-## Description
-Tile a 2^n x 2^n board with one missing square using
-non-overlapping L-shaped trominoes.
+Plain Java 17+, no libraries.
 
-Use only three colors and ensure that no two
-trominoes sharing an edge have the same color.
+| File | What it is |
+|---|---|
+| `src/ColoredTromino.java` | `List<Tromino> tileTromino(int n, int missingRow, int missingCol)` – divide and conquer tiling + 3-colouring. `main` runs the 3 report test cases. |
+| `src/TrominoStressTest.java` | Checks every missing square on boards 4×4 to 64×64 (5,456 boards). |
+| `src/TrominoVisualize.java` | Saves each test's output picture in `outputs/`. |
+| `src/Draw.java` | Picture helpers. |
+| `outputs/` | Output screenshots of the 3 test cases. |
 
-The solution should output the positions and colors
-of all placed trominoes.
+Run from this folder:
 
-## Required Technique
-Divide and Conquer
-
-## Function
-tileTromino(n, missingRow, missingCol)
+```
+javac -d out src/*.java
+java -cp out ColoredTromino
+java -cp out TrominoStressTest
+java -cp out TrominoVisualize
+```
