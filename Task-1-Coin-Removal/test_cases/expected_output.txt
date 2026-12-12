@@ -1,0 +1,19 @@
+# One result per case, in the same order as input.txt
+TRUE
+FALSE
+FALSE
+TRUE
+TRUE
+FALSE
+TRUE
+FALSE
+TRUE
+TRUE
+FALSE
+FALSE
+FALSE
+TRUE
+FALSE
+TRUE
+FALSE
+TRUE
