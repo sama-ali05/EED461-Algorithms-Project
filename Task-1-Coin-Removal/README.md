@@ -9,9 +9,6 @@ Coin-Removal/
 ├── main.py
 ├── test.py
 ├── README.md
-└── test_cases/
-    ├── input.txt
-    └── expected_output.txt
 ```
 
 ## Requirements
