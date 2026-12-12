@@ -1,0 +1,87 @@
+# Task 4 - Point Coloring
+# Test Cases
+
+========================================
+TEST CASE 1: 3x3 Grid (Valid Input)
+========================================
+
+Input:
+9
+0 0
+0 1
+0 2
+1 0
+1 1
+1 2
+2 0
+2 1
+2 2
+
+Expected Output:
+P1 = (0, 0) -> Black
+P2 = (0, 1) -> White
+P3 = (0, 2) -> White
+P4 = (1, 0) -> White
+P5 = (1, 1) -> Black
+P6 = (1, 2) -> Black
+P7 = (2, 0) -> White
+P8 = (2, 1) -> Black
+P9 = (2, 2) -> Black
+
+Improvement Iterations: 5
+Horizontal Lines: PASS
+Vertical Lines: PASS
+Final Result: SUCCESS
+
+
+========================================
+TEST CASE 2: 2x2 Grid (Valid Input)
+========================================
+
+Input:
+4
+0 0
+0 1
+1 0
+1 1
+
+Expected Output:
+P1 = (0, 0) -> White
+P2 = (0, 1) -> Black
+P3 = (1, 0) -> Black
+P4 = (1, 1) -> White
+
+Improvement Iterations: 2
+Horizontal Lines: PASS
+Vertical Lines: PASS
+Final Result: SUCCESS
+
+
+========================================
+TEST CASE 3: Duplicate Points (Invalid Input)
+========================================
+
+Input:
+2
+0 0
+0 0
+
+Expected Output:
+Input Error: All points must be distinct.
+
+Final Result: REJECTED
+
+
+========================================
+TEST CASE 4: Empty Input (Valid Edge Case)
+========================================
+
+Input:
+0
+
+Expected Output:
+Coloring Results: Empty
+Horizontal Lines: No points to validate
+Vertical Lines: No points to validate
+
+Final Result: SUCCESS
